@@ -30,7 +30,9 @@ import { site } from '../lib/site'
 
  <section>
   <h2>Summary</h2>
-  <p>Software Developer, currently on industry placement at Westpac New Zealand as a Forward Deployment Engineering Intern, working out what undocumented internal systems actually do and mapping them so the teams who rely on them can decide what to do next. Shifted from fifteen years in customer service to a career in tech via Dev Academy; server-side gives structure to the part of my brain that needs it, the front end gives an outlet to my artistic side, and I found the home I did not know I was looking for. Neurodivergent, and I've learned this is not a weakness but is in fact a strength I can use — it comes with empathy, active listening, and years of practice giving and receiving feedback, pairing on hard problems, and working through conflict without making it personal. I plan and doc before I write code, gate accessibility up front (WCAG 2.2 AA) on my own projects, and on Dev Academy's AI Launchpad, which I finished in November, my work was on the guardrails for agentic development rather than the prompts.</p>
+  <p>Software Developer, currently on industry placement at Westpac New Zealand as a Forward Deployment Engineering Intern, working out what undocumented internal systems actually do and mapping them so the teams who rely on them can decide what to do next.</p>
+  <p>Shifted from fifteen years in customer service to a career in tech via Dev Academy; server-side gives structure to the part of my brain that needs it, the front end gives an outlet to my artistic side, and I found the home I did not know I was looking for. Neurodivergent, and I've learned this is not a weakness but is in fact a strength I can use — it comes with empathy, active listening, and years of practice giving and receiving feedback, pairing on hard problems, and working through conflict without making it personal.</p>
+  <p>I plan and document before I write code, gate accessibility up front (WCAG 2.2 AA) on my own projects, and on Dev Academy's AI Launchpad, which I finished in November, my work was on the guardrails for agentic development rather than the prompts.</p>
 </section>
 
 <section>
@@ -38,7 +40,7 @@ import { site } from '../lib/site'
 
   <article class="job">
     <h3>Westpac New Zealand</h3>
-    <p class="job-meta">Auckland, NZ <span aria-hidden="true"> · </span> Sep 2026 to Present</p>
+    <p class="job-meta">Auckland, NZ <span aria-hidden="true"> · </span> Sep 2026 to Dec 2026</p>
 
     <div class="role">
       <h4>Forward Deployment Engineering Intern, Digital Tech <span class="role-dates">Dev Academy AI Launchpad industry placement</span></h4>
@@ -101,6 +103,17 @@ import { site } from '../lib/site'
       <p><strong>Stack:</strong> Express + Knex + SQLite on the server and React + Vite on the client</p>
       <p><strong>Role:</strong> Solo build</p>
       <p><strong>Outcome:</strong> Dev Academy challenge, earned three credentials. Personal library designed for how I read, deployed on Render.</p>
+    </li>
+    <li>
+      <h3>vixenz.dev: portfolio site</h3>
+      <p class="project-meta">
+        <a href={site.url}>vixenz.dev</a>
+        <span aria-hidden="true"> · </span>
+        <a href="https://github.com/serina-mcfall/vixenz-portfolio">github.com/serina-mcfall/vixenz-portfolio</a>
+      </p>
+      <p><strong>Stack:</strong> Astro, MDX, React, Tailwind CSS, Playwright + axe-core, Cloudflare Pages</p>
+      <p><strong>Role:</strong> Solo build</p>
+      <p><strong>Outcome:</strong> Designed and built my portfolio site, including this CV. WCAG 2.2 AA audits before merge, checked with automated axe-core tests in Playwright. 79 merged pull requests.</p>
     </li>
     <li>
       <h3>Atlas: a visual concept library</h3>
@@ -215,17 +228,6 @@ import { site } from '../lib/site'
     <h3>Dev Academy Aotearoa</h3>
     <p class="edu-meta">Auckland, NZ <span aria-hidden="true"> · </span> Apr 2026 to Nov 2026</p>
     <p>Full-stack web development bootcamp, then AI Launchpad. New Zealand Certificate in Applied Digital Technology (Level 6) — completed November 2026, results pending. Passed all 11 assessment credentials, several ahead of deadline.</p>
-
-    <div class="role">
-      <ul>
-        <li>Owned the documentation corpus for launchpad-26/buzz, an open-source hive-mind communication platform: 233 files covering architecture, schema, standards, capabilities and agent definitions, across 30 merged pull requests.</li>
-        <li>Built The Professor out of that work, a skill that creates documentation, maintains it and vets it in one pass — automating the whole loop rather than just the first draft.</li>
-        <li>Built a PR review agent for the same codebase toward one of its two required merge approvals; hardened the containment boundary against prompt injection with a mutation-testing harness, and fact-checked the research it was proposed on against primary sources.</li>
-        <li>Project Manager for the 3-person Buzz team: triaging the GitHub issue queue, reviewing PRs as they land, and making merge calls from what other reviewers found.</li>
-        <li>Built Loom, a zero-dependency Python dashboard and Claude Code skill tracking a fleet of coding agents across git worktrees; audited my own build against reality and closed all 32 findings.</li>
-        <li>Shipped three solo projects: Moonlit Library (deployed on Render), Atlas (accessibility-first concept library reworked from the bootcamp brief), and vixenz.dev (portfolio site, Astro on Cloudflare Pages). WCAG 2.2 AA audits before merge on all three.</li>
-      </ul>
-    </div>
   </article>
 
   <article class="edu">
@@ -242,7 +244,7 @@ import { site } from '../lib/site'
 
 <section>
   <h2>Interests</h2>
-  <p>Painting, digital art, Diamond dots, resin. Writing and worldbuilding, D&amp;D, Magic the Gathering. Gaming (Where Winds Meet), reading, Chinese and Korean Dramas.</p>
+  <p>Painting, digital art, diamond dots, resin. Writing and worldbuilding, D&amp;D, Magic: The Gathering. Gaming (Where Winds Meet), reading, Chinese and Korean dramas.</p>
 </section>
 
 <section class="references">
@@ -742,6 +744,7 @@ import { site } from '../lib/site'
     .cv h2 {
       margin-bottom: 0.3rem;
       font-size: 9pt;
+      break-after: avoid;
     }
     .cv .projects, .cv .other {
       gap: 0.55rem;
