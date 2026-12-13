@@ -31,7 +31,7 @@ import { site } from '../lib/site'
  <section>
   <h2>Summary</h2>
   <p>Software Developer, currently on industry placement at Westpac New Zealand as a Forward Deployment Engineering Intern, working out what undocumented internal systems actually do and mapping them so the teams who rely on them can decide what to do next.</p>
-  <p>Shifted from fifteen years in customer service to a career in tech via Dev Academy; server-side gives structure to the part of my brain that needs it, the front end gives an outlet to my artistic side, and I found the home I did not know I was looking for. Neurodivergent, and I've learned this is not a weakness but is in fact a strength I can use — it comes with empathy, active listening, and years of practice giving and receiving feedback, pairing on hard problems, and working through conflict without making it personal.</p>
+  <p>Shifted from thirty years in customer service to a career in tech via Dev Academy; server-side gives structure to the part of my brain that needs it, the front end gives an outlet to my artistic side, and I found the home I did not know I was looking for. Neurodivergent, and I've learned this is not a weakness but is in fact a strength I can use — it comes with empathy, active listening, and years of practice giving and receiving feedback, pairing on hard problems, and working through conflict without making it personal.</p>
   <p>I plan and document before I write code, gate accessibility up front (WCAG 2.2 AA) on my own projects, and on Dev Academy's AI Launchpad, which I finished in November, my work was on the guardrails for agentic development rather than the prompts.</p>
 </section>
 
@@ -94,6 +94,15 @@ import { site } from '../lib/site'
       <p><strong>Outcome:</strong> Designed and ran a constrained 24-hour experiment asking whether a cost-aware, multi-model agent organisation could deploy itself from one prompt and deliver a predefined MVP without losing scope, quality, accessibility or review independence. Codex reviewed independently of the Claude builders, and a deterministic Python supervisor executed every merge so that no model could approve its own work. The apparatus ran its full window and froze on schedule to the second, across 290 ledger entries and 44 observer reports — which is not the same claim as the build succeeding. It recorded its own defects: a deadlock at T+0.44h, a watchdog failure, and two protocol deviations logged unapproved.</p>
     </li>
     <li>
+      <h3>Wellbeing app</h3>
+      <p class="project-meta">
+        <span class="deploy-note">private repo, available on request</span>
+      </p>
+      <p><strong>Stack:</strong> Next.js, React, TypeScript, Supabase (PostgreSQL + Auth, row-level security), Zod, OpenRouter, Vitest, Playwright, GitHub Actions</p>
+      <p><strong>Role:</strong> Solo build, phase one complete</p>
+      <p><strong>Outcome:</strong> It started as an experiment to see if a fully automated agent farm could build it from a single prompt; the experiment failed, which was the point, and everything was recorded. After the experiment, I still wanted to build it, to help with keeping track of my mental health and to pick out triggers, and to give my daughter a safe place where she can keep track of her moods. Phase one has check-ins, a journal, support sessions, an AI companion with a safety prompt, and insights. The next part is back-end mapping: pulling out the triggers for different moods, when they happen and why.</p>
+    </li>
+    <li>
       <h3>Moonlit Library</h3>
       <p class="project-meta">
         <a href="https://moonlit-library.onrender.com">moonlit-library.onrender.com</a>
@@ -102,7 +111,16 @@ import { site } from '../lib/site'
       </p>
       <p><strong>Stack:</strong> Express + Knex + SQLite on the server and React + Vite on the client</p>
       <p><strong>Role:</strong> Solo build</p>
-      <p><strong>Outcome:</strong> Dev Academy challenge, earned three credentials. Personal library designed for how I read, deployed on Render.</p>
+      <p><strong>Outcome:</strong> Dev Academy challenge, earned three credentials. Personal library designed for how I read, deployed on Render. Built a REST API for my books.</p>
+    </li>
+    <li>
+      <h3>Jobfinder</h3>
+      <p class="project-meta">
+        <span class="deploy-note">private repo, available on request</span>
+      </p>
+      <p><strong>Stack:</strong> Python, FastAPI, SQLModel + SQLite, MCP server (four tools), pytest</p>
+      <p><strong>Role:</strong> Solo build, in progress</p>
+      <p><strong>Outcome:</strong> Jobfinder is an app that lets you look through job listings on LinkedIn and Seek and pull the data into the app (this part I'm still working on). It rates the jobs against a rubric of seven neurodivergent-friendly signals. You can then apply for those jobs, and it keeps track of the jobs you've applied for (also in progress).</p>
     </li>
     <li>
       <h3>vixenz.dev: portfolio site</h3>
@@ -205,6 +223,7 @@ import { site } from '../lib/site'
         <ul class="skill-list">
           <li>Tailwind CSS</li>
           <li>Cloudflare Pages</li>
+          <li>Cloudflare Workers</li>
           <li>Supabase (Auth + hosted Postgres)</li>
           <li>MDX</li>
         </ul>
@@ -214,7 +233,7 @@ import { site } from '../lib/site'
       <dt>Learning next</dt>
       <dd>
         <ul class="skill-list">
-          <li>Cloudflare Workers (D1, KV, R2, Queues)</li>
+          <li>Cloudflare D1, KV, R2 + Queues</li>
           <li>Anthropic + OpenAI APIs</li>
           <li>Client-side E2EE</li>
         </ul>
@@ -229,7 +248,7 @@ import { site } from '../lib/site'
   <article class="edu">
     <h3>Dev Academy Aotearoa</h3>
     <p class="edu-meta">Auckland, NZ <span aria-hidden="true"> · </span> Apr 2026 to Nov 2026</p>
-    <p>Full-stack web development bootcamp — passed and certified; passed all 11 assessment credentials, several ahead of deadline. AI Launchpad — coursework completed November 2026, assessed under the New Zealand Certificate in Applied Digital Technology (Level 6), results pending.</p>
+    <p>Full-stack web development bootcamp — passed and certified; passed all 11 assessment credentials, several ahead of deadline. AI Launchpad — coursework completed November 2026, assessed under the New Zealand Certificate in Applied Digital Technology (Level 6), results pending. Gave a cohort lightning talk on treating accessibility as a design decision, not decoration.</p>
   </article>
 
   <article class="edu">
