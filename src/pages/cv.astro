@@ -103,6 +103,17 @@ import { site } from '../lib/site'
       <p><strong>Outcome:</strong> It started as an experiment to see if a fully automated agent farm could build it from a single prompt; the experiment failed, which was the point, and everything was recorded. After the experiment, I still wanted to build it, to help with keeping track of my mental health and to pick out triggers, and to give my daughter a safe place where she can keep track of her moods. Phase one has check-ins, a journal, support sessions, an AI companion with a safety prompt, and insights. The next part is back-end mapping: pulling out the triggers for different moods, when they happen and why.</p>
     </li>
     <li>
+      <h3>Family Travel Planner</h3>
+      <p class="project-meta">
+        <span class="deploy-note">in deployment</span>
+        <span aria-hidden="true"> · </span>
+        <span class="deploy-note">private repo, available on request</span>
+      </p>
+      <p><strong>Stack:</strong> React + Vite, one Cloudflare Worker API, Cloudflare D1 (SQL) + KV, Anthropic API (Claude) with Zod structured output, Cloudflare Access, Vitest</p>
+      <p><strong>Role:</strong> Solo build</p>
+      <p><strong>Outcome:</strong> I built it so my family could plan trips together. I also have it set up so that close friends and family can use it, and eventually the public, if they choose to. Describe a trip, and Claude writes a day-by-day itinerary that fits everyone's ages, dietary needs, access needs and interests. Day and trip cost totals are added up in code, never by the AI.</p>
+    </li>
+    <li>
       <h3>Moonlit Library</h3>
       <p class="project-meta">
         <a href="https://moonlit-library.onrender.com">moonlit-library.onrender.com</a>
